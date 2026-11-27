@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="用旅伴、天數、預算與旅遊風格，找出台灣行程提案。">
+  <title>島途旅行｜台灣旅遊行程推薦</title>
+  <link rel="stylesheet" href="website/site.css">
+  <script defer src="website/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#planner">跳到行程規劃</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">島</span><span>島途旅行<small>ISLAND ROUTES</small></span></a>
+      <nav aria-label="主要導覽">
+        <a href="#weekly">旅遊週報</a>
+        <a href="#planner">規劃行程</a>
+      </nav>
+    </div>
+  </header>
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">台灣旅遊行程推薦</p>
+          <h1 id="hero-title">下一趟，<br>照你的步調走。</h1>
+          <p>島途旅行從台灣旅遊週報出發，把景點整理成便於比較的行程提案。選擇旅伴、預算與興趣，找到值得進一步詢問的旅程。</p>
+          <a class="button primary" href="#planner">開始規劃</a>
+        </div>
+        <figure class="hero-figure">
+          <div class="hero-image" role="img" aria-label="暮光照亮台灣風格的山脈與海岸"></div>
+          <figcaption>AI 生成情境示意</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="wrap planner" id="planner" aria-labelledby="planner-title">
+      <div class="section-heading">
+        <p class="kicker">旅遊偏好</p>
+        <h2 id="planner-title">這趟想怎麼玩？</h2>
+      </div>
+      <div class="planner-grid">
+        <form id="preferences" class="panel">
+          <fieldset>
+            <legend>旅遊對象</legend>
+            <div class="choices">
+              <label><input type="radio" name="audience" value="親子" required checked><span>親子</span></label>
+              <label><input type="radio" name="audience" value="情侶"><span>情侶</span></label>
+              <label><input type="radio" name="audience" value="熟齡"><span>熟齡</span></label>
+            </div>
+          </fieldset>
+          <div class="field-grid">
+            <label for="budget">預算上限 <small id="budget-unit">新台幣元／人／整趟</small>
+              <input id="budget" name="budget" type="number" inputmode="numeric" min="1" max="999999999" step="1" value="2500" required aria-describedby="budget-unit budget-error">
+              <span class="error" id="budget-error" hidden>請輸入 1 至 999,999,999 的整數。</span>
+            </label>
+            <label for="days">旅遊天數
+              <select id="days" name="days" required><option value="1">1 天</option><option value="2">2 天</option><option value="3">3 天</option><option value="4">4 天</option><option value="5">5 天</option></select>
+            </label>
+          </div>
+          <fieldset aria-describedby="style-help style-error">
+            <legend>旅遊風格</legend>
+            <p class="field-help" id="style-help">至少選一項，可複選。</p>
+            <div class="choices styles">
+              <label><input type="checkbox" name="style" value="親子探索" checked><span>親子探索</span></label>
+              <label><input type="checkbox" name="style" value="自然景觀"><span>自然景觀</span></label>
+              <label><input type="checkbox" name="style" value="藝文"><span>藝文</span></label>
+              <label><input type="checkbox" name="style" value="節慶"><span>節慶</span></label>
+            </div>
+            <p class="error" id="style-error" hidden>請至少選一項旅遊風格。</p>
+          </fieldset>
+          <details class="more">
+            <summary>出遊日期與行動需求（選填）</summary>
+            <label for="start">出遊起日 <input id="start" name="start" type="date"></label>
+            <label for="departure">出發地 <input id="departure" name="departure" type="text" maxlength="60" placeholder="例如：臺北市"></label>
+            <label class="checkline"><input type="checkbox" name="mobility">需要無階梯動線</label>
+          </details>
+          <fieldset class="mode">
+            <legend>資料模式</legend>
+            <label class="checkline"><input type="checkbox" name="demo">使用教學示範（含模擬方案及價格）</label>
+          </fieldset>
+          <button class="button primary run" type="submit">比對旅遊方案</button>
+        </form>
+        <div class="results-area" aria-labelledby="results-title">
+          <div class="results-head"><h3 id="results-title">行程提案</h3><span class="results-mode" id="results-mode">旅遊研究資料</span></div>
+          <p id="status" class="status" role="status" aria-atomic="true"></p>
+          <div id="results"></div>
+          <section class="panel consultation" aria-labelledby="contact-title">
+            <h3 id="contact-title">諮詢摘要</h3>
+            <label class="sr-only" for="draft">可選取的諮詢內容</label>
+            <textarea id="draft" readonly rows="6"></textarea>
+            <button class="button secondary" type="button" id="copy">複製諮詢需求</button>
+            <p id="copy-status" class="field-help" role="status"></p>
+          </section>
+        </div>
+      </div>
+      <noscript>請啟用 JavaScript，以使用行程比對與諮詢摘要。</noscript>
+    </section>
+    <section class="weekly" id="weekly" aria-labelledby="weekly-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="kicker">2026-W48｜11 月 23 日至 29 日</p>
+          <h2 id="weekly-title">台灣旅遊情報週報</h2>
+          <p>查詢日期 2026-11-27（台北時間）</p>
+        </div>
+        <div class="weekly-grid" id="weekly-items"></div>
+        <p><a href="docs/weekly-report.md">閱讀完整週報</a>　<a href="research/sources.md">查閱來源紀錄</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><strong>島途旅行</strong><span>旅行社獲客網站示範</span></footer>
+  <script id="research-data" type="application/json">{
+  "schemaVersion": 1,
+  "checkedDate": "2026-11-27",
+  "timeZone": "Asia/Taipei",
+  "statusDefinitions": {
+    "已驗證": "官方來源支持已收錄的名稱、地區、特色及適用的活動日期。",
+    "待確認": "官方證據不足或需按指定出遊日期另查。",
+    "模擬資料": "示範用虛構資料，不供對客推薦。"
+  },
+  "records": [
+    {
+      "id": "TW-001",
+      "type": "景點",
+      "name": "國立臺灣博物館",
+      "region": "臺北市中正區",
+      "features": "以臺灣的動植物標本、地質礦物及民俗文化藏品為特色。",
+      "audiences": [
+        "親子"
+      ],
+      "audienceReason": "適合想從自然史與在地文化認識臺灣的家庭。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "不適用",
+        "start": null,
+        "end": null,
+        "notes": "常設景點，本筆未收錄特展或其他定期活動。"
+      },
+      "sources": [
+        {
+          "id": "TW-001-S1",
+          "name": "交通部觀光署觀光多媒體開放資料｜國立臺灣博物館",
+          "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_379000000a_000022",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "指定日期的展覽及開放狀況"
+        }
+      ]
+    },
+    {
+      "id": "TW-002",
+      "type": "景點",
+      "name": "國立海洋科技博物館",
+      "region": "基隆市中正區",
+      "features": "透過互動展品介紹海洋科學、環境及文化。",
+      "audiences": [
+        "親子"
+      ],
+      "audienceReason": "適合對海洋與科學有興趣的家庭。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "不適用",
+        "start": null,
+        "end": null,
+        "notes": "常設景點，本筆未收錄特展或其他定期活動。"
+      },
+      "sources": [
+        {
+          "id": "TW-002-S1",
+          "name": "交通部觀光署觀光多媒體開放資料｜國立海洋科技博物館",
+          "url": "https://media.taiwan.net.tw/en-us/portal/travel/details/attraction_a15011000h_000157",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "指定展廳的開放狀況及體驗年齡限制"
+        }
+      ]
+    },
+    {
+      "id": "TW-003",
+      "type": "活動",
+      "name": "2026 新北歡樂耶誕城",
+      "region": "新北市板橋區",
+      "features": "板橋主題燈區有耶誕燈飾及聲光展演，活動期間安排特色市集。",
+      "audiences": [
+        "親子",
+        "情侶"
+      ],
+      "audienceReason": "親子可安排賞燈，情侶可安排夜景與市集。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "已驗證",
+        "start": "2026-11-13",
+        "end": "2026-12-27",
+        "notes": "此為整體展期，各子活動另有日程。"
+      },
+      "sources": [
+        {
+          "id": "TW-003-S1",
+          "name": "交通部觀光署觀光多媒體開放資料｜2026新北歡樂耶誕城",
+          "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/event_382000000a_004068",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        },
+        {
+          "id": "TW-003-S2",
+          "name": "新北市觀光旅遊網｜2026新北歡樂耶誕城",
+          "url": "https://newtaipei.travel/zh-tw/calendar/detail/4068",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        },
+        {
+          "id": "TW-003-S3",
+          "name": "新北歡樂耶誕城官方網站｜市集與燈飾",
+          "url": "https://christmasland.ntpc.gov.tw/news-detail.php?i=245",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "指定子活動的日期與場地、當日人潮及管制"
+        }
+      ]
+    },
+    {
+      "id": "TW-004",
+      "type": "景點",
+      "name": "淡水漁人碼頭",
+      "region": "新北市淡水區",
+      "features": "淡水河口漁港景觀，有情人橋與木棧道。",
+      "audiences": [
+        "情侶"
+      ],
+      "audienceReason": "適合想以港景散步與拍照為主的旅客。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "不適用",
+        "start": null,
+        "end": null,
+        "notes": "常設景點，本筆未收錄特展或其他定期活動。"
+      },
+      "sources": [
+        {
+          "id": "TW-004-S1",
+          "name": "交通部觀光署觀光多媒體開放資料｜淡水漁人碼頭",
+          "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_382000000a_109659",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        },
+        {
+          "id": "TW-004-S2",
+          "name": "新北市觀光旅遊網｜淡水漁人碼頭",
+          "url": "https://newtaipei.travel/zh-tw/Attractions/Detail/109659",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "當日天候及橋面或棧道路段開放狀況"
+        }
+      ]
+    },
+    {
+      "id": "TW-005",
+      "type": "活動",
+      "name": "2026 草嶺古道芒花季",
+      "region": "新北市貢寮區、宜蘭縣頭城鎮",
+      "features": "沿古道賞芒，主辦方安排遊客中心集章等活動。",
+      "audiences": [
+        "情侶"
+      ],
+      "audienceReason": "適合平時有健行習慣、希望安排秋季戶外行程的旅伴。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "已驗證",
+        "start": "2026-11-14",
+        "end": "2026-12-13",
+        "notes": "僅週六、日辦理。採主辦方延期後的日期。"
+      },
+      "sources": [
+        {
+          "id": "TW-005-S1",
+          "name": "東北角及宜蘭海岸國家風景區管理處｜活動官網",
+          "url": "https://events.necoast-nsa.gov.tw/flower26/index.html",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        },
+        {
+          "id": "TW-005-S2",
+          "name": "東北角及宜蘭海岸國家風景區管理處｜延期公告",
+          "url": "https://www.necoast-nsa.gov.tw/News-Content.aspx?a=6&l=1&nid=2373",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        },
+        {
+          "id": "TW-005-S3",
+          "name": "草嶺古道芒花季官方網站｜活動內容",
+          "url": "https://events.necoast-nsa.gov.tw/flower26/page-2.html",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "步道路況、封閉異動、天候及旅客步行能力"
+        }
+      ]
+    },
+    {
+      "id": "TW-006",
+      "type": "活動",
+      "name": "臺北最High新年城－2027 跨年活動",
+      "region": "臺北市信義區｜臺北市政府前市民廣場",
+      "features": "市民廣場有跨年晚會，與台北101新年倒數活動相互呼應。",
+      "audiences": [
+        "情侶"
+      ],
+      "audienceReason": "適合喜歡現場表演、能接受夜間人潮的旅伴。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "已驗證",
+        "start": "2026-12-31",
+        "end": "2027-01-01",
+        "notes": "跨午夜的主晚會日期。"
+      },
+      "sources": [
+        {
+          "id": "TW-006-S1",
+          "name": "臺北旅遊網｜2027跨年活動",
+          "url": "https://travel.taipei/zh-tw/event-calendar/details/66403",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        },
+        {
+          "id": "TW-006-S2",
+          "name": "2027臺北最HIGH新年城｜活動官方網站",
+          "url": "https://2027newyear.travel.taipei/zh-tw/",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "當日交通管制、入場動線及返程安排"
+        }
+      ]
+    },
+    {
+      "id": "TW-007",
+      "type": "景點",
+      "name": "向山行政暨遊客中心",
+      "region": "南投縣魚池鄉",
+      "features": "日月潭畔的清水模建築，可結合湖景與建築觀賞。",
+      "audiences": [
+        "熟齡",
+        "情侶"
+      ],
+      "audienceReason": "適合偏好湖景與建築、希望自行掌握遊覽步調的旅客。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "不適用",
+        "start": null,
+        "end": null,
+        "notes": "常設景點，本筆未收錄特展或其他定期活動。"
+      },
+      "sources": [
+        {
+          "id": "TW-007-S1",
+          "name": "交通部觀光署觀光多媒體開放資料｜向山行政暨遊客中心",
+          "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_a15010600h_000078",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        },
+        {
+          "id": "TW-007-S2",
+          "name": "日月潭國家風景區管理處｜向山行政暨遊客中心",
+          "url": "https://www.sunmoonlake.gov.tw/zh-tw/attractions/Attractions?A=20&Id=78&P=1&R=10008090",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "指定日期的參觀動線、休息點及無障礙設施"
+        }
+      ]
+    },
+    {
+      "id": "TW-008",
+      "type": "景點",
+      "name": "北投溫泉博物館",
+      "region": "臺北市北投區",
+      "features": "由昔日的公共浴場改設，適合認識北投溫泉史與浴場建築。",
+      "audiences": [
+        "熟齡"
+      ],
+      "audienceReason": "適合對歷史建築及地方生活史有興趣的旅客。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "不適用",
+        "start": null,
+        "end": null,
+        "notes": "常設景點，本筆未收錄特展或其他定期活動。"
+      },
+      "sources": [
+        {
+          "id": "TW-008-S1",
+          "name": "交通部觀光署觀光多媒體開放資料｜北投溫泉博物館",
+          "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_379000000a_000033",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        },
+        {
+          "id": "TW-008-S2",
+          "name": "臺北市政府文化局｜北投溫泉博物館",
+          "url": "https://culture.gov.taipei/cp.aspx?n=680DE22A4F00B25F",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "古蹟內外的階梯與無障礙參觀動線"
+        }
+      ]
+    },
+    {
+      "id": "TW-009",
+      "type": "景點",
+      "name": "國立故宮博物院（北部院區）",
+      "region": "臺北市士林區",
+      "features": "外雙溪院區有文物展覽，適合安排藝術與歷史主題參觀。",
+      "audiences": [
+        "熟齡"
+      ],
+      "audienceReason": "適合偏好室內藝文展覽、希望挑選重點展廳的旅客。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "不適用",
+        "start": null,
+        "end": null,
+        "notes": "常設景點，本筆未收錄特展或其他定期活動。"
+      },
+      "sources": [
+        {
+          "id": "TW-009-S1",
+          "name": "交通部觀光署觀光多媒體開放資料｜國立故宮博物院",
+          "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_379000000a_000019",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "指定展品是否在展、休息點及無障礙參觀動線"
+        }
+      ]
+    }
+  ]
+}</script>
+</body>
+</html>

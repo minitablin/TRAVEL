@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>台灣旅遊情報｜旅行社行銷簡報</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#141c1a;color:#f7f5ec;font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif}
+.viewer{min-height:100dvh;display:grid;grid-template-rows:1fr auto}
+.stage{display:grid;place-items:center;padding:12px;min-width:0}
+.slide{width:min(100%,calc((100dvh - 86px)*16/9),1440px);aspect-ratio:16/9;container-type:inline-size;background:var(--paper);color:var(--ink);border-radius:4px}
+.slide[hidden]{display:none}
+.canvas{position:relative;min-height:100%;padding:4cqw 6cqw 3cqw;display:flex;flex-direction:column;gap:.9cqw}
+.label{display:flex;align-items:center;gap:1.2cqw;color:var(--accent);font-size:1.55cqw;font-weight:800;letter-spacing:.12em}
+.label::before{content:"";width:3.6cqw;height:.42cqw;background:currentColor}
+h1,h2,p{margin:0}
+h1,h2{font-size:5.5cqw;line-height:1.16;font-weight:900;letter-spacing:-.035em}
+.lead{font-size:2.3cqw;line-height:1.42}
+.rows{margin:1.7cqw 0 0;padding:0;list-style:none}
+.rows li{display:grid;grid-template-columns:36% 1fr;gap:2cqw;align-items:center;padding:1.12cqw 0;border-top:1px solid color-mix(in srgb,currentColor 26%,transparent);font-size:2.03cqw;line-height:1.36}
+.rows strong{font-size:2.23cqw}
+.note{font-size:1.58cqw;line-height:1.5;margin-top:.5cqw}
+.sources{font-size:1.23cqw;line-height:1.55;margin-top:auto;padding-top:.5cqw;display:flex;gap:.35em 1.15em;flex-wrap:wrap}
+a{color:inherit;text-underline-offset:.18em}
+.cover .canvas{justify-content:center;gap:1.8cqw}
+.cover h1{font-size:9.4cqw}
+.cover .lead{font-size:3cqw}
+.cover .sources{margin-top:0}
+.controls{display:flex;justify-content:center;gap:8px;align-items:center;padding:2px 10px 12px}
+button{font:inherit;color:inherit;background:#263632;border:1px solid #75877e;border-radius:5px;padding:8px 12px;min-height:42px;cursor:pointer}
+button:disabled{opacity:.48;cursor:default}
+:focus-visible{outline:3px solid #eeb600;outline-offset:3px}
+#position{min-width:56px;text-align:center;font-variant-numeric:tabular-nums}
+:fullscreen{background:#141c1a}
+@media(max-width:650px) and (orientation:portrait){
+ .stage{align-items:start;padding:10px}
+ .slide{width:100%;aspect-ratio:auto}
+ .canvas{padding:26px 21px;gap:10px}
+ .label{font-size:15px}
+ .label::before{width:24px;height:3px}
+ h1,h2,.cover h1{font-size:clamp(34px,9vw,55px)}
+ .lead,.cover .lead{font-size:20px}
+ .rows li{grid-template-columns:1fr;gap:4px;padding:11px 0;font-size:16px}
+ .rows strong{font-size:19px}
+ .note,.sources{font-size:14px}
+ .controls{position:sticky;bottom:0;background:#141c1a;padding-top:8px}
+}
+@media print{
+ body{background:white}
+ .stage{display:block;padding:0}
+ .slide,.slide[hidden]{display:block;width:100%;aspect-ratio:16/9;break-after:page;border-radius:0;print-color-adjust:exact}
+ .slide:last-child{break-after:auto}
+ .controls{display:none}
+ @page{size:13.333in 7.5in;margin:0}
+}
+</style>
+<main class="viewer">
+<div class="stage">
+<section class="slide cover" aria-labelledby="title-1" style="--paper:#123d35;--ink:#fcf8e9;--accent:#f3bf60">
+<div class="canvas">
+<p class="label">課程主題</p>
+<h1 id="title-1">台灣旅遊情報</h1>
+<p class="lead">旅行社行銷與提案練習</p>
+<ul class="rows"><li><strong>親子・情侶・熟齡</strong><span>依旅伴、出遊日期與偏好挑選行程</span></li></ul>
+<p class="note">2026-W48　報導期間 11/23–11/29</p>
+
+</div>
+</section>
+<section class="slide" aria-labelledby="title-2" style="--paper:#f8f2df;--ink:#19372d;--accent:#8b470f" hidden>
+<div class="canvas">
+<p class="label">市場需求</p>
+<h2 id="title-2">旅客在意什麼？</h2>
+<p class="lead">諮詢時可先問的三類需求</p>
+<ul class="rows"><li><strong>親子</strong><span>孩子幾歲？想看展，還是想動手探索？</span></li><li><strong>情侶</strong><span>想散步拍照，還是安排健行或夜間活動？</span></li><li><strong>熟齡</strong><span>希望走多久？需要休息點或無階梯動線嗎？</span></li></ul>
+
+
+</div>
+</section>
+<section class="slide" aria-labelledby="title-3" style="--paper:#f7e7a4;--ink:#342c17;--accent:#774216" hidden>
+<div class="canvas">
+<p class="label">親子旅遊</p>
+<h2 id="title-3">跟著孩子的興趣選</h2>
+<p class="lead">自然史、海洋科學與賞燈</p>
+<ul class="rows"><li><strong>國立臺灣博物館</strong><span>臺北・動植物標本與地質礦物 <sup><a href="https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_379000000a_000022" aria-label="觀光署・臺博館" target="_blank" rel="noopener">[1]</a></sup></span></li><li><strong>國立海洋科技博物館</strong><span>基隆・海洋科學互動展品 <sup><a href="https://media.taiwan.net.tw/en-us/portal/travel/details/attraction_a15011000h_000157" aria-label="觀光署・海科館" target="_blank" rel="noopener">[2]</a></sup></span></li><li><strong>新北歡樂耶誕城</strong><span>板橋・2026/11/13–12/27，子活動另有日程 <sup><a href="https://newtaipei.travel/zh-tw/calendar/detail/4068" aria-label="新北市觀旅網・耶誕城" target="_blank" rel="noopener">[3]</a></sup></span></li></ul>
+<p class="note">待確認：展廳開放、體驗年齡、子活動場次</p>
+<div class="sources"><span>來源查詢 2026-11-27</span><a href="https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_379000000a_000022" target="_blank" rel="noopener">[1] 觀光署・臺博館</a><a href="https://media.taiwan.net.tw/en-us/portal/travel/details/attraction_a15011000h_000157" target="_blank" rel="noopener">[2] 觀光署・海科館</a><a href="https://newtaipei.travel/zh-tw/calendar/detail/4068" target="_blank" rel="noopener">[3] 新北市觀旅網・耶誕城</a></div>
+</div>
+</section>
+<section class="slide" aria-labelledby="title-4" style="--paper:#802d41;--ink:#fff1e7;--accent:#ffdb8d" hidden>
+<div class="canvas">
+<p class="label">情侶旅遊</p>
+<h2 id="title-4">散步、健行或跨年</h2>
+<p class="lead">依兩人的步調挑選</p>
+<ul class="rows"><li><strong>淡水漁人碼頭</strong><span>情人橋、木棧道與港景 <sup><a href="https://newtaipei.travel/zh-tw/Attractions/Detail/109659" aria-label="新北市觀旅網・漁人碼頭" target="_blank" rel="noopener">[4]</a></sup></span></li><li><strong>草嶺古道芒花季</strong><span>2026/11/14–12/13，僅週六、日 <sup><a href="https://events.necoast-nsa.gov.tw/flower26/index.html" aria-label="東北角管理處・芒花季" target="_blank" rel="noopener">[5]</a></sup></span></li><li><strong>臺北 2027 跨年晚會</strong><span>市民廣場・2026/12/31–2027/01/01 <sup><a href="https://travel.taipei/zh-tw/event-calendar/details/66403" aria-label="臺北旅遊網・跨年" target="_blank" rel="noopener">[6]</a></sup></span></li></ul>
+<p class="note">待確認：天候、步道路況、交通管制與返程</p>
+<div class="sources"><span>來源查詢 2026-11-27</span><a href="https://newtaipei.travel/zh-tw/Attractions/Detail/109659" target="_blank" rel="noopener">[4] 新北市觀旅網・漁人碼頭</a><a href="https://events.necoast-nsa.gov.tw/flower26/index.html" target="_blank" rel="noopener">[5] 東北角管理處・芒花季</a><a href="https://travel.taipei/zh-tw/event-calendar/details/66403" target="_blank" rel="noopener">[6] 臺北旅遊網・跨年</a></div>
+</div>
+</section>
+<section class="slide" aria-labelledby="title-5" style="--paper:#cfebdf;--ink:#153e35;--accent:#12604f" hidden>
+<div class="canvas">
+<p class="label">熟齡旅遊</p>
+<h2 id="title-5">湖景與藝文慢遊</h2>
+<p class="lead">依興趣、步行時間與休息需求挑選</p>
+<ul class="rows"><li><strong>向山行政暨遊客中心</strong><span>南投・日月潭湖景與清水模建築 <sup><a href="https://www.sunmoonlake.gov.tw/zh-tw/attractions/Attractions?A=20&amp;Id=78&amp;P=1&amp;R=10008090" aria-label="日月潭管理處・向山" target="_blank" rel="noopener">[7]</a></sup></span></li><li><strong>北投溫泉博物館</strong><span>臺北・公共浴場建築與溫泉史 <sup><a href="https://culture.gov.taipei/cp.aspx?n=680DE22A4F00B25F" aria-label="臺北市文化局・北投" target="_blank" rel="noopener">[8]</a></sup></span></li><li><strong>國立故宮博物院北部院區</strong><span>臺北・外雙溪文物展覽 <sup><a href="https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_379000000a_000019" aria-label="觀光署・故宮" target="_blank" rel="noopener">[9]</a></sup></span></li></ul>
+<p class="note">待確認：階梯、休息點、無障礙動線及在展展品</p>
+<div class="sources"><span>來源查詢 2026-11-27</span><a href="https://www.sunmoonlake.gov.tw/zh-tw/attractions/Attractions?A=20&amp;Id=78&amp;P=1&amp;R=10008090" target="_blank" rel="noopener">[7] 日月潭管理處・向山</a><a href="https://culture.gov.taipei/cp.aspx?n=680DE22A4F00B25F" target="_blank" rel="noopener">[8] 臺北市文化局・北投</a><a href="https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_379000000a_000019" target="_blank" rel="noopener">[9] 觀光署・故宮</a></div>
+</div>
+</section>
+<section class="slide" aria-labelledby="title-6" style="--paper:#f8f2df;--ink:#19372d;--accent:#8b470f" hidden>
+<div class="canvas">
+<p class="label">推薦方案</p>
+<h2 id="title-6">三種行程提案</h2>
+<p class="lead">各選一個主景點，再依旅客偏好調整</p>
+<ul class="rows"><li><strong>親子・海洋探索</strong><span>海科館為主，依年齡挑選展廳。 <sup><a href="https://media.taiwan.net.tw/en-us/portal/travel/details/attraction_a15011000h_000157" aria-label="觀光署・海科館" target="_blank" rel="noopener">[2]</a></sup></span></li><li><strong>情侶・港景散步</strong><span>淡水漁人碼頭為主，依天候調整。 <sup><a href="https://newtaipei.travel/zh-tw/Attractions/Detail/109659" aria-label="新北市觀旅網・漁人碼頭" target="_blank" rel="noopener">[4]</a></sup></span></li><li><strong>熟齡・湖畔慢遊</strong><span>向山為主，依步行需求規劃休息。 <sup><a href="https://www.sunmoonlake.gov.tw/zh-tw/attractions/Attractions?A=20&amp;Id=78&amp;P=1&amp;R=10008090" aria-label="日月潭管理處・向山" target="_blank" rel="noopener">[7]</a></sup></span></li></ul>
+
+<div class="sources"><span>來源查詢 2026-11-27</span><a href="https://media.taiwan.net.tw/en-us/portal/travel/details/attraction_a15011000h_000157" target="_blank" rel="noopener">[2] 觀光署・海科館</a><a href="https://newtaipei.travel/zh-tw/Attractions/Detail/109659" target="_blank" rel="noopener">[4] 新北市觀旅網・漁人碼頭</a><a href="https://www.sunmoonlake.gov.tw/zh-tw/attractions/Attractions?A=20&amp;Id=78&amp;P=1&amp;R=10008090" target="_blank" rel="noopener">[7] 日月潭管理處・向山</a></div>
+</div>
+</section>
+<section class="slide" aria-labelledby="title-7" style="--paper:#193f3a;--ink:#f9f4df;--accent:#f4c971" hidden>
+<div class="canvas">
+<p class="label">旅行社的專業優勢</p>
+<h2 id="title-7">專業服務提案</h2>
+<p class="lead">把查證與行程規劃放進同一次諮詢</p>
+<ul class="rows"><li><strong>官方資訊查核</strong><span>核對活動日期、來源與異動。</span></li><li><strong>旅客偏好配對</strong><span>依旅伴、興趣與步行需求提出選項。</span></li><li><strong>行前條件確認</strong><span>確認開放、交通與參觀動線。</span></li></ul>
+
+
+</div>
+</section>
+<section class="slide" aria-labelledby="title-8" style="--paper:#f2c05e;--ink:#372614;--accent:#6c350d" hidden>
+<div class="canvas">
+<p class="label">諮詢行動</p>
+<h2 id="title-8">你的下一趟台灣旅行</h2>
+<p class="lead">聯絡旅行社，提供這三項資訊</p>
+<ul class="rows"><li><strong>出遊日期</strong><span>哪幾天可以出發？</span></li><li><strong>旅伴與出發地</strong><span>和誰一起？從哪裡出發？</span></li><li><strong>旅遊偏好</strong><span>想看的主題、預算與步行需求。</span></li></ul>
+<p class="note">業務練習：提出一個選項，說明推薦理由與待確認事項。</p>
+
+</div>
+</section>
+</div>
+<nav class="controls" aria-label="簡報控制">
+<button id="previous" type="button" aria-label="上一張">← 上一張</button>
+<output id="position" aria-live="polite">1 / 8</output>
+<button id="next" type="button" aria-label="下一張">下一張 →</button>
+<button id="fullscreen" type="button">全螢幕</button>
+</nav>
+</main>
+<script>
+const viewer = document.querySelector('.viewer');
+const slides = [...document.querySelectorAll('.slide')];
+const previous = document.querySelector('#previous');
+const next = document.querySelector('#next');
+const position = document.querySelector('#position');
+const fullscreen = document.querySelector('#fullscreen');
+let current = 0;
+function show(index) {
+  current = Math.max(0, Math.min(index, slides.length - 1));
+  slides.forEach((slide, i) => { slide.hidden = i !== current; });
+  position.textContent = (current + 1) + ' / ' + slides.length;
+  previous.disabled = current === 0;
+  next.disabled = current === slides.length - 1;
+  window.scrollTo(0, 0);
+}
+previous.addEventListener('click', () => show(current - 1));
+next.addEventListener('click', () => show(current + 1));
+async function toggleFullscreen() {
+  try {
+    if (document.fullscreenElement) await document.exitFullscreen();
+    else await viewer.requestFullscreen();
+  } catch {
+    fullscreen.textContent = '請使用瀏覽器全螢幕';
+  }
+}
+if (!document.fullscreenEnabled) fullscreen.disabled = true;
+fullscreen.addEventListener('click', toggleFullscreen);
+document.addEventListener('fullscreenchange', () => {
+  fullscreen.textContent = document.fullscreenElement ? '離開全螢幕' : '全螢幕';
+});
+document.addEventListener('keydown', event => {
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.preventDefault();
+    show(current + (event.key === 'ArrowRight' ? 1 : -1));
+  }
+  if (event.key.toLowerCase() === 'f' && document.fullscreenEnabled) toggleFullscreen();
+});
+show(0);
+</script>
+</html>

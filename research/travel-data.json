@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "checkedDate": "2026-11-27",
+  "timeZone": "Asia/Taipei",
+  "statusDefinitions": {
+    "已驗證": "官方來源支持已收錄的名稱、地區、特色及適用的活動日期。",
+    "待確認": "官方證據不足或需按指定出遊日期另查。",
+    "模擬資料": "示範用虛構資料，不供對客推薦。"
+  },
+  "records": [
+    {
+      "id": "TW-001",
+      "type": "景點",
+      "name": "國立臺灣博物館",
+      "region": "臺北市中正區",
+      "features": "以臺灣的動植物標本、地質礦物及民俗文化藏品為特色。",
+      "audiences": [
+        "親子"
+      ],
+      "audienceReason": "適合想從自然史與在地文化認識臺灣的家庭。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "不適用",
+        "start": null,
+        "end": null,
+        "notes": "常設景點，本筆未收錄特展或其他定期活動。"
+      },
+      "sources": [
+        {
+          "id": "TW-001-S1",
+          "name": "交通部觀光署觀光多媒體開放資料｜國立臺灣博物館",
+          "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_379000000a_000022",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "指定日期的展覽及開放狀況"
+        }
+      ]
+    },
+    {
+      "id": "TW-002",
+      "type": "景點",
+      "name": "國立海洋科技博物館",
+      "region": "基隆市中正區",
+      "features": "透過互動展品介紹海洋科學、環境及文化。",
+      "audiences": [
+        "親子"
+      ],
+      "audienceReason": "適合對海洋與科學有興趣的家庭。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "不適用",
+        "start": null,
+        "end": null,
+        "notes": "常設景點，本筆未收錄特展或其他定期活動。"
+      },
+      "sources": [
+        {
+          "id": "TW-002-S1",
+          "name": "交通部觀光署觀光多媒體開放資料｜國立海洋科技博物館",
+          "url": "https://media.taiwan.net.tw/en-us/portal/travel/details/attraction_a15011000h_000157",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "指定展廳的開放狀況及體驗年齡限制"
+        }
+      ]
+    },
+    {
+      "id": "TW-003",
+      "type": "活動",
+      "name": "2026 新北歡樂耶誕城",
+      "region": "新北市板橋區",
+      "features": "板橋主題燈區有耶誕燈飾及聲光展演，活動期間安排特色市集。",
+      "audiences": [
+        "親子",
+        "情侶"
+      ],
+      "audienceReason": "親子可安排賞燈，情侶可安排夜景與市集。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "已驗證",
+        "start": "2026-11-13",
+        "end": "2026-12-27",
+        "notes": "此為整體展期，各子活動另有日程。"
+      },
+      "sources": [
+        {
+          "id": "TW-003-S1",
+          "name": "交通部觀光署觀光多媒體開放資料｜2026新北歡樂耶誕城",
+          "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/event_382000000a_004068",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        },
+        {
+          "id": "TW-003-S2",
+          "name": "新北市觀光旅遊網｜2026新北歡樂耶誕城",
+          "url": "https://newtaipei.travel/zh-tw/calendar/detail/4068",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        },
+        {
+          "id": "TW-003-S3",
+          "name": "新北歡樂耶誕城官方網站｜市集與燈飾",
+          "url": "https://christmasland.ntpc.gov.tw/news-detail.php?i=245",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "指定子活動的日期與場地、當日人潮及管制"
+        }
+      ]
+    },
+    {
+      "id": "TW-004",
+      "type": "景點",
+      "name": "淡水漁人碼頭",
+      "region": "新北市淡水區",
+      "features": "淡水河口漁港景觀，有情人橋與木棧道。",
+      "audiences": [
+        "情侶"
+      ],
+      "audienceReason": "適合想以港景散步與拍照為主的旅客。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "不適用",
+        "start": null,
+        "end": null,
+        "notes": "常設景點，本筆未收錄特展或其他定期活動。"
+      },
+      "sources": [
+        {
+          "id": "TW-004-S1",
+          "name": "交通部觀光署觀光多媒體開放資料｜淡水漁人碼頭",
+          "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_382000000a_109659",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        },
+        {
+          "id": "TW-004-S2",
+          "name": "新北市觀光旅遊網｜淡水漁人碼頭",
+          "url": "https://newtaipei.travel/zh-tw/Attractions/Detail/109659",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "當日天候及橋面或棧道路段開放狀況"
+        }
+      ]
+    },
+    {
+      "id": "TW-005",
+      "type": "活動",
+      "name": "2026 草嶺古道芒花季",
+      "region": "新北市貢寮區、宜蘭縣頭城鎮",
+      "features": "沿古道賞芒，主辦方安排遊客中心集章等活動。",
+      "audiences": [
+        "情侶"
+      ],
+      "audienceReason": "適合平時有健行習慣、希望安排秋季戶外行程的旅伴。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "已驗證",
+        "start": "2026-11-14",
+        "end": "2026-12-13",
+        "notes": "僅週六、日辦理。採主辦方延期後的日期。"
+      },
+      "sources": [
+        {
+          "id": "TW-005-S1",
+          "name": "東北角及宜蘭海岸國家風景區管理處｜活動官網",
+          "url": "https://events.necoast-nsa.gov.tw/flower26/index.html",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        },
+        {
+          "id": "TW-005-S2",
+          "name": "東北角及宜蘭海岸國家風景區管理處｜延期公告",
+          "url": "https://www.necoast-nsa.gov.tw/News-Content.aspx?a=6&l=1&nid=2373",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        },
+        {
+          "id": "TW-005-S3",
+          "name": "草嶺古道芒花季官方網站｜活動內容",
+          "url": "https://events.necoast-nsa.gov.tw/flower26/page-2.html",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "步道路況、封閉異動、天候及旅客步行能力"
+        }
+      ]
+    },
+    {
+      "id": "TW-006",
+      "type": "活動",
+      "name": "臺北最High新年城－2027 跨年活動",
+      "region": "臺北市信義區｜臺北市政府前市民廣場",
+      "features": "市民廣場有跨年晚會，與台北101新年倒數活動相互呼應。",
+      "audiences": [
+        "情侶"
+      ],
+      "audienceReason": "適合喜歡現場表演、能接受夜間人潮的旅伴。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "已驗證",
+        "start": "2026-12-31",
+        "end": "2027-01-01",
+        "notes": "跨午夜的主晚會日期。"
+      },
+      "sources": [
+        {
+          "id": "TW-006-S1",
+          "name": "臺北旅遊網｜2027跨年活動",
+          "url": "https://travel.taipei/zh-tw/event-calendar/details/66403",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        },
+        {
+          "id": "TW-006-S2",
+          "name": "2027臺北最HIGH新年城｜活動官方網站",
+          "url": "https://2027newyear.travel.taipei/zh-tw/",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "當日交通管制、入場動線及返程安排"
+        }
+      ]
+    },
+    {
+      "id": "TW-007",
+      "type": "景點",
+      "name": "向山行政暨遊客中心",
+      "region": "南投縣魚池鄉",
+      "features": "日月潭畔的清水模建築，可結合湖景與建築觀賞。",
+      "audiences": [
+        "熟齡",
+        "情侶"
+      ],
+      "audienceReason": "適合偏好湖景與建築、希望自行掌握遊覽步調的旅客。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "不適用",
+        "start": null,
+        "end": null,
+        "notes": "常設景點，本筆未收錄特展或其他定期活動。"
+      },
+      "sources": [
+        {
+          "id": "TW-007-S1",
+          "name": "交通部觀光署觀光多媒體開放資料｜向山行政暨遊客中心",
+          "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_a15010600h_000078",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        },
+        {
+          "id": "TW-007-S2",
+          "name": "日月潭國家風景區管理處｜向山行政暨遊客中心",
+          "url": "https://www.sunmoonlake.gov.tw/zh-tw/attractions/Attractions?A=20&Id=78&P=1&R=10008090",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "指定日期的參觀動線、休息點及無障礙設施"
+        }
+      ]
+    },
+    {
+      "id": "TW-008",
+      "type": "景點",
+      "name": "北投溫泉博物館",
+      "region": "臺北市北投區",
+      "features": "由昔日的公共浴場改設，適合認識北投溫泉史與浴場建築。",
+      "audiences": [
+        "熟齡"
+      ],
+      "audienceReason": "適合對歷史建築及地方生活史有興趣的旅客。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "不適用",
+        "start": null,
+        "end": null,
+        "notes": "常設景點，本筆未收錄特展或其他定期活動。"
+      },
+      "sources": [
+        {
+          "id": "TW-008-S1",
+          "name": "交通部觀光署觀光多媒體開放資料｜北投溫泉博物館",
+          "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_379000000a_000033",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        },
+        {
+          "id": "TW-008-S2",
+          "name": "臺北市政府文化局｜北投溫泉博物館",
+          "url": "https://culture.gov.taipei/cp.aspx?n=680DE22A4F00B25F",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "古蹟內外的階梯與無障礙參觀動線"
+        }
+      ]
+    },
+    {
+      "id": "TW-009",
+      "type": "景點",
+      "name": "國立故宮博物院（北部院區）",
+      "region": "臺北市士林區",
+      "features": "外雙溪院區有文物展覽，適合安排藝術與歷史主題參觀。",
+      "audiences": [
+        "熟齡"
+      ],
+      "audienceReason": "適合偏好室內藝文展覽、希望挑選重點展廳的旅客。",
+      "status": "已驗證",
+      "eventDates": {
+        "status": "不適用",
+        "start": null,
+        "end": null,
+        "notes": "常設景點，本筆未收錄特展或其他定期活動。"
+      },
+      "sources": [
+        {
+          "id": "TW-009-S1",
+          "name": "交通部觀光署觀光多媒體開放資料｜國立故宮博物院",
+          "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_379000000a_000019",
+          "publicationDate": null,
+          "checkedDate": "2026-11-27"
+        }
+      ],
+      "checkedDate": "2026-11-27",
+      "pendingChecks": [
+        {
+          "status": "待確認",
+          "item": "指定展品是否在展、休息點及無障礙參觀動線"
+        }
+      ]
+    }
+  ]
+}

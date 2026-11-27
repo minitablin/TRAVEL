@@ -1,0 +1,44 @@
+# Secrets, environment files, and private records
+.env
+.env.*
+.envrc
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+.npmrc
+.netrc
+credentials.json
+credentials-*.json
+service-account*.json
+secrets.*
+secrets/
+private/
+customer-data/
+customers/
+.aws/
+.codex/
+.agents/
+
+# Dependencies, build outputs, and local settings
+node_modules/
+dist/
+coverage/
+.cache/
+.vercel/
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+
+# Local exports. Keep the poster image used by the website and storyboard.
+/slides.pptx
+/slides-imagegen.html
+/slides-imagegen-art.png
+/slides-gpt-poster.html
+/slides-gpt-png/
+/*.zip
+/video/*.mp4
+/video/.ffmpeg-*
